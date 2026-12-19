@@ -24,11 +24,11 @@ func three() string{
 	return "heeeeeee"
 }
 
-func main(){
-	defer one();
-	raihan:= Student{name: "raihan sharif",age: 23}
-	raihan.getinfo()
-	defer two()
-	defer three()
+// func main(){
+// 	defer one();
+// 	raihan:= Student{name: "raihan sharif",age: 23}
+// 	raihan.getinfo()
+// 	defer two()
+// 	defer three()
 
-}
+// }
